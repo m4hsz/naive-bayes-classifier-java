@@ -1,6 +1,7 @@
 # Naive Bayes Classifier in Pure Java
 
 A from-scratch implementation of a discrete **Naive Bayes classifier** built in pure Java (zero external libraries) as part of the **Algorithms and Computational Modeling (AMC)** course at **Instituto Superior Técnico (IST), 2026/27**.
+**Grade:** 
 
 The project separates model training (`Aprende`) from inference (`Classifica`) through a custom sparse serialization format (`.nb`), uses log-space arithmetic with **Log-Sum-Exp** normalization to prevent numerical underflow, and implements an exact $\Theta(mnk)$ **Leave-One-Out (LOO)** cross-validation algorithm.
 
